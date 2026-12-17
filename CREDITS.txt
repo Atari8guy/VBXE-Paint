@@ -1,0 +1,26 @@
+VBXE PAINT - CREDITS FOR THE INCLUDED FONTS AND PICTURES
+
+FONTS (FONTS\)
+  SLIM.FNT, BOLD.FNT, ITALIC.FNT
+      Original designs made for VBXE Paint. Free to use and share.
+  UNSCII.FNT, UNSTHIN.FNT, UNSFANT.FNT, UNSALT.FNT
+      From Unscii by viznut (unscii-8, -thin, -fantasy, -alt),
+      http://viznut.fi/unscii/ - public domain (CC0).
+      Converted to Atari .FNT; Atari graphics keys mapped to the
+      matching Unscii shapes.
+  PCFONT.FNT
+      font8x8 by Daniel Hepper, based on Marcel Sondaar's 8x8 font
+      (IBM public-domain VGA shapes), https://github.com/dhepper/font8x8 -
+      public domain.
+
+PICTURES (SAMPLES\)  - all 320x240, 256 colours
+  MOUNTAIN.GIF  "Parallax Mountain" layers by Luis Zuno (@ansimuz),
+                ansimuz.com - CC0. Layers combined, doubled and cropped.
+  EARTH.GIF     "Earthrise" from Apollo 11 (NASA photo AS11-44-6552).
+                NASA images are generally not subject to US copyright.
+  WAVE.GIF      "The Great Wave off Kanagawa", Katsushika Hokusai (c. 1831),
+                public domain; restored scan via Wikimedia Commons.
+  WATERFAL.GIF  Original picture made for VBXE Paint, with colour animation
+                (press TAB). Free to use and share.
+  FRACTAL.GIF   Mandelbrot set ("Seahorse Valley"), generated for VBXE Paint,
+                with colour animation (press TAB). Free to use and share.

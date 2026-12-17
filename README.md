@@ -1,0 +1,46 @@
+# VBXE Paint
+
+A 320×240, 256-colour paint program for the Atari 8-bit with the VBXE video upgrade. It loads and saves standard .GIF files.
+
+**Version 1.0** · AI-coded (Claude Opus 5.5)
+
+## Features
+
+- **Real GIF files**: loads GIF87a and GIF89a pictures and saves GIFs that open on a PC
+- **256 colours at 320×240**: pen, line, boxes, ovals, flood fill, spray, custom brushes, zoom and up to 3 undo steps (Ctrl+Z / Ctrl+Y)
+- **Palette editor**: blend, copy, swap and sort colours; load and save .ACT palettes
+- **Colour cycling**: animate parts of a picture by cycling palette ranges, saved inside the GIF
+- **Symmetry drawing**: mirror left/right, top/bottom or four ways
+- **Text tool**: type on your picture in any standard Atari .FNT font, at several sizes
+- **Mouse-driven**: tool buttons, tooltips and built-in help screens
+- **Your choice of DOS**: runs under MyDOS or SpartaDOS X, with full sub-folder support
+
+## Requirements
+
+- Atari 8-bit (XL/XE) with VBXE
+- Atari ST or Amiga mouse
+- MyDOS or SpartaDOS X
+
+## Files
+
+| File | What it is |
+| --- | --- |
+| `VBXPAINT.XEX` | The program |
+| `VBXPAINT_MYDOS.atr` | 360K MyDOS disk with the program, manual, fonts and sample pictures (not bootable: boot your DOS, then use it as a data disk) |
+| `VBXPAINT_SDX.atr` | The same disk in SpartaDOS format |
+| `VBXE Paint User Manual.pdf` | Full user manual |
+| `FONTS/` | 8 fonts for the text tool |
+| `SAMPLES/` | 5 sample pictures, three with colour cycling |
+| `CREDITS.txt` | Where the fonts and pictures come from, and their licences |
+
+## How it was made
+
+I designed VBXE Paint, wrote the requirements and tested every build in the Altirra emulator. The code was written by Claude Opus 5.5, an AI model from Anthropic.
+
+The included fonts and pictures are public domain or CC0; see `CREDITS.txt`.
+
+## Feedback
+
+Feature requests are welcome as an issue here.
+
+More of my Atari projects: https://atari8guy.wordpress.com
