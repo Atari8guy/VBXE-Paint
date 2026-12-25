@@ -2,7 +2,7 @@
 
 A 320×240, 256-colour paint program for the Atari 8-bit with the VBXE video upgrade. It loads and saves standard .GIF files.
 
-**Version 1.0** · AI-coded (Claude Opus 5.5)
+**Version 1.1** · AI-coded (Claude Opus 5.5)
 
 ## Features
 
@@ -12,8 +12,16 @@ A 320×240, 256-colour paint program for the Atari 8-bit with the VBXE video upg
 - **Colour cycling**: animate parts of a picture by cycling palette ranges, saved inside the GIF
 - **Symmetry drawing**: mirror left/right, top/bottom or four ways
 - **Text tool**: type on your picture in any standard Atari .FNT font, at several sizes
-- **Mouse-driven**: tool buttons, tooltips and built-in help screens
+- **Mouse-driven**: tool buttons and tooltips
+- **Help on screen**: a contents page of "how to" topics and a key list, from a plain-text help file you can edit
 - **Your choice of DOS**: runs under MyDOS or SpartaDOS X, with full sub-folder support
+
+## What's new in 1.1
+
+- An animated title screen
+- New help: a contents page and eleven plain-language "how to" topics (VBXPAINT.HLP)
+- The crosshair no longer flickers or disappears while you draw
+- Fixed garbled pictures when a GIF was loaded from the SpartaDOS X command line
 
 ## Requirements
 
@@ -26,7 +34,8 @@ A 320×240, 256-colour paint program for the Atari 8-bit with the VBXE video upg
 | File | What it is |
 | --- | --- |
 | `VBXPAINT.XEX` | The program |
-| `VBXPAINT_MYDOS.atr` | 360K MyDOS disk with the program, manual, fonts and sample pictures (not bootable: boot your DOS, then use it as a data disk) |
+| `VBXPAINT.HLP` | The help pages (keep it next to the program) |
+| `VBXPAINT_MYDOS.atr` | 360K MyDOS disk with the program, help file, manual, fonts and sample pictures (not bootable: boot your DOS, then use it as a data disk) |
 | `VBXPAINT_SDX.atr` | The same disk in SpartaDOS format |
 | `VBXE Paint User Manual.pdf` | Full user manual |
 | `FONTS/` | 8 fonts for the text tool |
