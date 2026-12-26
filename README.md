@@ -2,7 +2,7 @@
 
 A 320×240, 256-colour paint program for the Atari 8-bit with the VBXE video upgrade. It loads and saves standard .GIF files.
 
-**Version 1.1** · AI-coded (Claude Opus 5.5)
+**Version 1.2** · AI-coded (Claude Opus 5.5)
 
 ## Features
 
@@ -12,9 +12,14 @@ A 320×240, 256-colour paint program for the Atari 8-bit with the VBXE video upg
 - **Colour cycling**: animate parts of a picture by cycling palette ranges, saved inside the GIF
 - **Symmetry drawing**: mirror left/right, top/bottom or four ways
 - **Text tool**: type on your picture in any standard Atari .FNT font, at several sizes
-- **Mouse-driven**: tool buttons and tooltips
+- **Mouse or tablet**: ST or Amiga mouse, Atari Touch Tablet (CX-77) or KoalaPad; tool buttons and tooltips
 - **Help on screen**: a contents page of "how to" topics and a key list, from a plain-text help file you can edit
 - **Your choice of DOS**: runs under MyDOS or SpartaDOS X, with full sub-folder support
+
+## What's new in 1.2
+
+- Atari Touch Tablet (CX-77) and KoalaPad support: press M to pick; on the Touch Tablet the stylus button draws, the right button right-clicks and the left button undoes
+- The help and the manual cover the tablets
 
 ## What's new in 1.1
 
@@ -26,7 +31,7 @@ A 320×240, 256-colour paint program for the Atari 8-bit with the VBXE video upg
 ## Requirements
 
 - Atari 8-bit (XL/XE) with VBXE
-- Atari ST or Amiga mouse
+- Atari ST or Amiga mouse, Atari Touch Tablet or KoalaPad
 - MyDOS or SpartaDOS X
 
 ## Files
