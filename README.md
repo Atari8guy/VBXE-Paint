@@ -37,7 +37,7 @@ A 320×240, 256-colour paint program for the Atari 8-bit with the VBXE video upg
 
 ## How it was made
 
-I designed VBXE Paint, wrote the requirements and tested every build in the Altirra emulator. The code was written by Claude Opus 5.5, an AI model from Anthropic.
+I designed VBXE Paint, wrote the requirements and tested every build in the Altirra emulator and on a real 800XL NTSC with a VBXE add-on. The code was written by Claude Opus 5.5, an AI model from Anthropic.
 
 The included fonts and pictures are public domain or CC0; see `CREDITS.txt`.
 
