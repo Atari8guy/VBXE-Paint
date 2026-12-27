@@ -2,7 +2,7 @@
 
 A 320×240, 256-colour paint program for the Atari 8-bit with the VBXE video upgrade. It loads and saves standard .GIF files.
 
-**Version 1.3.1** · AI-coded (Claude Opus 5.5)
+**Version 1.0** · AI-coded (Claude Opus 5.5)
 
 ## Features
 
@@ -15,30 +15,6 @@ A 320×240, 256-colour paint program for the Atari 8-bit with the VBXE video upg
 - **Joystick, mouse or tablet**: an ordinary joystick, ST or Amiga mouse, Atari Touch Tablet (CX-77) or KoalaPad; tool buttons and tooltips
 - **Help on screen**: a contents page of "how to" topics and a key list, from a plain-text help file you can edit
 - **Your choice of DOS**: runs under MyDOS or SpartaDOS X, with full sub-folder support
-
-## What's new in 1.3.1
-
-- Fixed crashes when opening help or the file list under SpartaDOS X set to keep its code in extended memory (`USE BANKED`)
-- After a picture loads, the swatch bar shows the colours it uses most (colour 0 stays first)
-- The number keys 1–9 pick the drive in the file list (in emulators, Shift+number could pick the wrong drive)
-- The palette editor shows `---` when no animation range is set
-- The blank lines above the picture stay black (seen in overscan mode)
-
-## What's new in 1.3
-
-- Joystick support, now the default pointer: fire draws, Shift+fire right-clicks, holding fire moves one pixel at a time for careful drawing, and a short tap moves exactly one pixel
-
-## What's new in 1.2
-
-- Atari Touch Tablet (CX-77) and KoalaPad support: press M to pick; on the Touch Tablet the stylus button draws, the right button right-clicks and the left button undoes
-- The help and the manual cover the tablets
-
-## What's new in 1.1
-
-- An animated title screen
-- New help: a contents page and eleven plain-language "how to" topics (VBXPAINT.HLP)
-- The crosshair no longer flickers or disappears while you draw
-- Fixed garbled pictures when a GIF was loaded from the SpartaDOS X command line
 
 ## Requirements
 
